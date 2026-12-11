@@ -6,15 +6,29 @@ const services = [
     title: "Video Production",
     description:
       "Creative product shoots and branding videos that capture your brand's essence and story.",
-    image: "/images/services-video.jpg",
+    image: "/images/service-video-production.jpg",
     href: "/services/video-production",
   },
   {
     title: "Podcast Production",
     description:
       "Professional podcast production that brings your voice and vision to life with clarity.",
-    image: "/images/service2.jpg",
+    image: "/images/service-podcast-production.jpg",
     href: "/services/podcast-production",
+  },
+  {
+    title: "Branding Services",
+    description:
+      "Branding and content production that strengthens your visual identity and tells your story with impact.",
+    image: "/images/service-branding.jpg",
+    href: "/services",
+  },
+  {
+    title: "Photo Production",
+    description:
+      "Professional product and brand photography in a fully equipped studio that captivates your audience.",
+    image: "/images/service-photo-production.jpg",
+    href: "/services",
   },
 ];
 

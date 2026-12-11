@@ -34,8 +34,8 @@ export default function AboutSection() {
           <div className="lg:col-span-6">
             <div className="relative w-full aspect-[4/5] sm:aspect-[3/4] lg:aspect-[768/877] rounded-[32px] overflow-hidden shadow-sm border border-gray-100">
               <Image
-                src="/images/about-presenter.jpg"
-                alt="Monk Podcast Studio Presenter"
+                src="/images/about-studio.jpg"
+                alt="Monk Podcast Studio recording setup"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"

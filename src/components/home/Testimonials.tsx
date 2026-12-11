@@ -2,8 +2,19 @@ import Image from "next/image";
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-20 md:py-28 bg-white">
-      <div className="container-custom">
+    <section
+      id="testimonials"
+      className="relative py-20 md:py-28 overflow-hidden"
+      style={{
+        backgroundImage: `url('/images/testimonials-bg.jpg')`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+    >
+      {/* Light overlay to keep dark text readable */}
+      <div className="absolute inset-0 bg-white/70" />
+
+      <div className="relative container-custom">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#0d141a] leading-tight mb-3 tracking-tight">

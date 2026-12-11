@@ -6,7 +6,7 @@ export default function Hero() {
       id="hero"
       className="relative min-h-[calc(100vh-80px)] flex items-center justify-center text-center overflow-hidden pt-28 pb-20"
       style={{
-        backgroundImage: `url('https://images.unsplash.com/photo-1647528903302-e39d43912d3a?w=1920&q=80&auto=format')`,
+        backgroundImage: `url('/images/hero-bg.jpg')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundAttachment: "fixed",
